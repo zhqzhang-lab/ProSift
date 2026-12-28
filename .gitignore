@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+weights/*
+*.pth
+*.pt
+*.bin
+*.safetensors
+!weights/prosift.pth
+data/
+results/
+logs/
+*.npy
+*.npz
+*.csv
+.pytest_cache/
+.DS_Store
